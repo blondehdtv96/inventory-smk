@@ -25,7 +25,7 @@
                             <i class="bi bi-file-earmark-spreadsheet me-2"></i>Download Template
                         </a></li>
                         <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#importModal">
+                        <li><a class="dropdown-item" href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#importModal">
                             <i class="bi bi-upload me-2"></i>Import Data Alat
                         </a></li>
                     </ul>
